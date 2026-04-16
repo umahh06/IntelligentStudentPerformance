@@ -4,7 +4,7 @@
 This project predicts student performance using machine learning techniques.
 
 ## 🛠️ Technologies Used
-- Python / Java (based on your project)
+- Python 
 - Machine Learning
 - Pandas / NumPy / Scikit-learn
 
